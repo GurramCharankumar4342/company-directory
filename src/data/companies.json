@@ -1,0 +1,171 @@
+{
+  "companies": [
+    { "id": 1, "name": "Infosys", "location": "San Francisco, CA", "industry": "Technology", "employees": 5000, "founded": 2010, "website": "www.techcorp.com", "description": "Leading software development company" },
+    { "id": 2, "name": "Wipro", "location": "New York, NY", "industry": "Finance", "employees": 3500, "founded": 2008, "website": "www.financehub.com", "description": "Financial services and investment management" },
+    { "id": 3, "name": "Cognizent", "location": "Denver, CO", "industry": "Energy", "employees": 2500, "founded": 2012, "website": "www.greenenergy.com", "description": "Renewable energy solutions provider" }, 
+    { "id": 4, "name": "Capgemini", "location": "Boston, MA", "industry": "Healthcare", "employees": 4000, "founded": 2005, "website": "www.healthplus.com", "description": "Healthcare technology and medical devices" }, 
+    { "id": 5, "name": "TCS", "location": "Chicago, IL", "industry": "Retail", "employees": 8000, "founded": 2000, "website": "www.retailmax.com", "description": "E-commerce and retail solutions" }, 
+    { "id": 6, "name": "CloudSync", "location": "Seattle, WA", "industry": "Technology", "employees": 1500, "founded": 2015, "website": "www.cloudsync.com", "description": "Cloud computing and storage solutions" }, 
+    { "id": 7, "name": "Antro PAI", "location": "Los Angeles, CA", "industry": "Media", "employees": 2000, "founded": 2011, "website": "www.mediastream.com", "description": "Digital content and streaming platform" }, 
+    { "id": 8, "name": "Medisoft", "location": "Detroit, MI", "industry": "Automotive", "employees": 6000, "founded": 2009, "website": "www.autodrive.com", "description": "Electric vehicle manufacturer" }, 
+    { "id": 9, "name": "FoodFresh", "location": "Portland, OR", "industry": "Food & Beverage", "employees": 1200, "founded": 2018, "website": "www.foodfresh.com", "description": "Organic food production and distribution" }, 
+    { "id": 10, "name": "EduLearn", "location": "Austin, TX", "industry": "Education", "employees": 800, "founded": 2016, "website": "www.edulearn.com", "description": "Online education and skill development platform" }, 
+    { "id": 11, "name": "InnovateTech", "location": "San Francisco, CA", "industry": "Technology", "employees": 3200, "founded": 2013, "website": "www.innovatetech.com", "description": "AI and machine learning solutions" }, 
+    { "id": 12, "name": "GlobalBank", "location": "New York, NY", "industry": "Finance", "employees": 5500, "founded": 1995, "website": "www.globalbank.com", "description": "International banking services" }, 
+    { "id": 13, "name": "BuildRight", "location": "Houston, TX", "industry": "Construction", "employees": 2200, "founded": 2007, "website": "www.buildright.com", "description": "Construction and real estate development" }, 
+    { "id": 14, "name": "PharmaCare", "location": "Philadelphia, PA", "industry": "Healthcare", "employees": 3800, "founded": 2002, "website": "www.pharmacare.com", "description": "Pharmaceutical research and development" }, 
+    { "id": 15, "name": "LogisticsPro", "location": "Atlanta, GA", "industry": "Logistics", "employees": 4200, "founded": 2006, "website": "www.logisticspro.com", "description": "Supply chain and logistics management" }
+    ,{
+      "id": 16,
+      "name": "InfoSol",
+      "location": "Bengaluru, Karnataka",
+      "industry": "Information Technology",
+      "employees": 4200,
+      "founded": 2014,
+      "website": "www.infosol.in",
+      "description": "Enterprise IT solutions and cloud services"
+    },
+    {
+      "id": 17,
+      "name": "AgriNova",
+      "location": "Hyderabad, Telangana",
+      "industry": "Agritech",
+      "employees": 1500,
+      "founded": 2018,
+      "website": "www.agrinova.in",
+      "description": "Smart agriculture and IoT solutions"
+    },
+    {
+      "id": 18,
+      "name": "UrbanPay",
+      "location": "Mumbai, Maharashtra",
+      "industry": "Fintech",
+      "employees": 3000,
+      "founded": 2016,
+      "website": "www.urbanpay.in",
+      "description": "Digital payments and financial services platform"
+    },
+    {
+      "id": 19,
+      "name": "MediHeal",
+      "location": "Delhi, India",
+      "industry": "Healthcare",
+      "employees": 2500,
+      "founded": 2012,
+      "website": "www.mediheal.in",
+      "description": "Telemedicine and digital health records"
+    },
+    {
+      "id": 20,
+      "name": "EduPrime",
+      "location": "Pune, Maharashtra",
+      "industry": "Education Technology",
+      "employees": 1100,
+      "founded": 2019,
+      "website": "www.eduprime.in",
+      "description": "Online learning and career development platform"
+    },
+    {
+      "id": 21,
+      "name": "BrightTech",
+      "location": "Bengaluru, Karnataka",
+      "industry": "Technology",
+      "employees": 2800,
+      "founded": 2013,
+      "website": "www.brighttech.in",
+      "description": "Software development and cloud integration"
+    },
+    {
+      "id": 22,
+      "name": "BrightTech",
+      "location": "Chennai, Tamil Nadu",
+      "industry": "Technology",
+      "employees": 1500,
+      "founded": 2013,
+      "website": "www.brighttech.in/chennai",
+      "description": "Mobile app development and AI solutions"
+    },
+    {
+      "id": 23,
+      "name": "BrightTech",
+      "location": "Hyderabad, Telangana",
+      "industry": "Technology",
+      "employees": 2100,
+      "founded": 2013,
+      "website": "www.brighttech.in/hyderabad",
+      "description": "Cybersecurity and DevOps services"
+    },
+    {
+      "id": 24,
+      "name": "BrightTech",
+      "location": "Noida, Uttar Pradesh",
+      "industry": "Technology",
+      "employees": 1950,
+      "founded": 2013,
+      "website": "www.brighttech.in/noida",
+      "description": "Web development and cloud support"
+    },
+    {
+      "id": 25,
+      "name": "BrightTech",
+      "location": "Kolkata, West Bengal",
+      "industry": "Technology",
+      "employees": 1600,
+      "founded": 2013,
+      "website": "www.brighttech.in/kolkata",
+      "description": "IT consulting and automation solutions"
+    },
+
+    {
+      "id": 26,
+      "name": "SolarWave",
+      "location": "Jaipur, Rajasthan",
+      "industry": "Renewable Energy",
+      "employees": 2500,
+      "founded": 2011,
+      "website": "www.solarwave.in",
+      "description": "Solar panel manufacturing and clean energy projects"
+    },
+    {
+      "id": 27,
+      "name": "AutoMatrix",
+      "location": "Chennai, Tamil Nadu",
+      "industry": "Automotive",
+      "employees": 3700,
+      "founded": 2009,
+      "website": "www.automatrix.in",
+      "description": "Automotive electronics and EV components"
+    },
+    {
+      "id": 28,
+      "name": "FoodBasket",
+      "location": "Ahmedabad, Gujarat",
+      "industry": "Food & Beverage",
+      "employees": 1400,
+      "founded": 2017,
+      "website": "www.foodbasket.in",
+      "description": "Organic food delivery and processing"
+    },
+    {
+      "id": 29,
+      "name": "BuildMate",
+      "location": "Kochi, Kerala",
+      "industry": "Construction",
+      "employees": 3200,
+      "founded": 2005,
+      "website": "www.buildmate.in",
+      "description": "Construction, architecture, and smart building solutions"
+    },
+    {
+      "id": 30,
+      "name": "TransLogix",
+      "location": "Nagpur, Maharashtra",
+      "industry": "Logistics",
+      "employees": 2800,
+      "founded": 2010,
+      "website": "www.translogix.in",
+      "description": "Transport, warehousing, and supply chain automation"
+    }
+
+  ]
+}
